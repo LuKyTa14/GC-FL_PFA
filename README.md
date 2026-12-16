@@ -80,10 +80,10 @@ La documentación completa de ingeniería (requerimientos, 26 casos de uso, dise
 * **[Informe Oficial del Proyecto Final (PDF)](docs/Informe_PFC_GC-FL.pdf)**
 
 ### Diagrama de Clases
-![Diagrama de Clases](docs/diagrama_clases.png)
+![Diagrama de Clases](docs/Diagrama_Clases.png)
 
 ### Modelo Relacional (Base de Datos)
-![Modelo Relacional](docs/diagrama_BD.png)
+![Modelo Relacional](docs/Diagrama_BD.png)
 
 ---
 
