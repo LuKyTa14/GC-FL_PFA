@@ -69,3 +69,25 @@ GC-FL_PFA/
 ├── build.sh           # Script de build y migraciones para Render
 ├── manage.py
 └── requirements.txt
+```
+
+---
+
+## Documentación Técnica y Diagramas
+
+La documentación completa de ingeniería (requerimientos, 26 casos de uso, diseño de software, 20 casos de prueba y manual de usuario) se encuentra disponible en la carpeta `docs/`:
+
+* **[Informe Oficial del Proyecto Final (PDF)](docs/Informe_PFC_GC-FL.pdf)**
+
+### Diagrama de Clases
+![Diagrama de Clases](docs/diagrama_clases.png)
+
+### Modelo Relacional (Base de Datos)
+![Modelo Relacional](docs/diagrama_bd.png)
+
+---
+
+## Autor
+
+**Lucas Fanchin**  
+Analista en Informática Aplicada — Facultad de Ingeniería y Ciencias Hídricas (FICH - UNL).
