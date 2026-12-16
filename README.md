@@ -83,7 +83,7 @@ La documentación completa de ingeniería (requerimientos, 26 casos de uso, dise
 ![Diagrama de Clases](docs/diagrama_clases.png)
 
 ### Modelo Relacional (Base de Datos)
-![Modelo Relacional](docs/diagrama_bd.png)
+![Modelo Relacional](docs/diagrama_BD.png)
 
 ---
 
